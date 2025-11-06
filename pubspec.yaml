@@ -1,0 +1,33 @@
+name: emotions
+description: Aplicación de seguimiento emocional
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.16.2
+  cloud_firestore: ^4.13.2
+  google_sign_in: ^6.1.5
+  flutter_tts: ^3.8.3
+  intl: ^0.18.1
+  provider: ^6.1.1
+  google_generative_ai: ^0.2.1
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/

@@ -1,0 +1,19 @@
+2025/11/04-21:07:33.933 2ff4 Reusing MANIFEST C:\Users\sarie\AppData\Local\Temp\flutter_tools.5c18061e\flutter_tools_chrome_device.860b308a\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2025/11/04-21:07:33.939 2ff4 Recovering log #16
+2025/11/04-21:07:33.940 2ff4 Reusing old log C:\Users\sarie\AppData\Local\Temp\flutter_tools.5c18061e\flutter_tools_chrome_device.860b308a\Default\EdgeCoupons/coupons_data.db/000016.log 
+2025/11/04-21:07:33.941 2ff4 Delete type=0 #4
+2025/11/04-21:07:33.941 2ff4 Delete type=0 #7
+2025/11/04-21:07:33.941 2ff4 Delete type=0 #10
+2025/11/04-21:07:33.941 2ff4 Delete type=0 #13
+2025/11/04-21:07:34.503 173c Level-0 table #20: started
+2025/11/04-21:07:34.510 173c Level-0 table #20: 672496 bytes OK
+2025/11/04-21:07:34.515 173c Delete type=0 #16
+2025/11/04-21:07:34.518 173c Compacting 4@0 + 1@1 files
+2025/11/04-21:07:34.526 173c Generated table #21@0: 4 keys, 672403 bytes
+2025/11/04-21:07:34.526 173c Compacted 4@0 + 1@1 files => 672403 bytes
+2025/11/04-21:07:34.529 173c compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/11/04-21:07:34.531 173c Delete type=2 #8
+2025/11/04-21:07:34.532 173c Delete type=2 #11
+2025/11/04-21:07:34.532 173c Delete type=2 #14
+2025/11/04-21:07:34.532 173c Delete type=2 #17
+2025/11/04-21:07:34.532 173c Delete type=2 #20

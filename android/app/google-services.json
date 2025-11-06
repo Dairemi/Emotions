@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "993195666962",
+    "project_id": "autenticacion-ec5c2",
+    "storage_bucket": "autenticacion-ec5c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:993195666962:android:e46f5fd93247b7332ef2cb",
+        "android_client_info": {
+          "package_name": "auth2.pag"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "993195666962-606fhuui5o7m6nn32hi06or4hqpfnvam.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDBGIUPPPCCouyGeIM3JlgWjhgNQK5fNc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "993195666962-606fhuui5o7m6nn32hi06or4hqpfnvam.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

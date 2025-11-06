@@ -1,0 +1,41 @@
+{
+   "checksum": "681361040e99d67d3bba3c070a6d7821",
+   "checksum_sha256": "18c495a57c657a06972b58c11c537599a7ef9262f4777ec9eb9e661094fb4c78",
+   "roots": {
+      "bookmark_bar": {
+         "children": [  ],
+         "date_added": "13406677290057514",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Barra de favoritos",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13406677290057514",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Otros favoritos",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13406677290057514",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Favoritos móviles",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCNbygUuaAQAAKg4QABgBIAAoBjAAOABAABIAKhhwUUxhYjgyNGMxZG40TWVoREcrY0NBPT1IA6AGDBKOAQgBEokBChx5eEovNmZ2a2VjcjdrcDVFUXpCNHRXTHBkYkU9EiQxMGNhMzczZS04ZDM1LTVjN2ItYjIyZC03NzE0MjMwZDgyZDQYACAAKAAwtK3wuI4zOMWx8LiOM0DFsfC4jjNKHGFSQ1dMZ2hGOWI1SW5xS0lEdnVKL2p2UWtGYz1aAGUAAAAAwj4CYAASjgEIAhKJAQocWWNTVG9udkVTUHdxQ3M0TDJjclZodjY4TDk4PRIkYjI2OTZmZjUtYjg4Yy01NzE1LTkyYzgtZTdiZWYwODQzMWE2GAAgACgAMLWt8LiOMzjvsfC4jjNA77HwuI4zShxvUFZraHdCUmJWNjVLQ1dSMitJT05IV29PdTg9WgBlAAAAAMI+AmAAEo4BCAMSiQEKHG5qZ0R1ODhlQ3J2WHA4NnBEN2ZIR2NxRnA4OD0SJDBhZTFjYjRmLTQ2OTgtNTgxNi05ZjM1LTUyZWM5NDFlMWQzMxgAIAAoADC6rfC4jjM4s7LwuI4zQLOy8LiOM0oceXpOQjAxY241NEE3Y1JVMHVUKy9QZ21UdFVvPVoAZQAAAADCPgJgADAAOAA=",
+   "version": 1
+}
