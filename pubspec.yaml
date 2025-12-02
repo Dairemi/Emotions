@@ -1,0 +1,47 @@
+name: mindful
+description: Aplicación de seguimiento emocional y bienestar mental
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.16.2
+  cloud_firestore: ^4.13.2
+  firebase_messaging: ^14.7.2
+  google_sign_in: ^6.1.5
+  flutter_tts: ^3.8.3
+  intl: ^0.18.1
+  provider: ^6.1.1
+  google_generative_ai: ^0.2.1
+  url_launcher: ^6.1.11
+  http: ^1.1.0
+  connectivity_plus: ^5.0.1
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  
+
+  assets:
+    - assets/images/logo.png
+    - assets/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
